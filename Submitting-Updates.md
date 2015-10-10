@@ -45,7 +45,7 @@ In this case:
 * `name`=`6.3`
 
 
-When you are submitting a release update, please also update the [hashes.plist](../blob/master/asod/data/hashes.plist) file to include the sha256 (`shasum -a 256 <file>`) of the `.tar.gz` file.
+When you are submitting a release update, please also update the [hashes.plist](https://github.com/samdmarshall/AOS-Downloader/blob/master/asod/data/hashes.plist) file to include the sha256 (`shasum -a 256 <file>`) of the `.tar.gz` file.
 
 
 ### Code Updates
