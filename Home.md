@@ -17,5 +17,5 @@ AOSD is a project I started to grant easier access to the open source packages t
 
 ### More Information
 
-* Submitting Update
+* [Submitting Updates](https://github.com/samdmarshall/AOS-Downloader/wiki/Submitting-Updates)
 * Future Plans
