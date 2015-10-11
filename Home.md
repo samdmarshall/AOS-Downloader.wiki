@@ -14,8 +14,8 @@ AOSD is a project I started to grant easier access to the open source packages t
 * Validates the downloaded packages via sha256 hash to ensure source is genuine
 * Can fetch updates to the release lists without upgrading or reinstalling the software
 
-
 ### More Information
 
+* [Tutorial](./Tutorial)
 * [Submitting Updates](./Submitting-Updates)
 * [Future Plans](./Future-Plans)
