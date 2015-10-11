@@ -1,5 +1,7 @@
 # Installing AOSD
 
+Installation is very simple, if you run into any issues please see the [Requirements](./Requirements) page of the wiki.
+
 ## From Source
 
 Via SSH:
