@@ -47,4 +47,6 @@ Python 3 Specific:
 
 ## Additional Requirements
 
+There is an assumption made that you have git installed when running `setup.py`. Since the recommended method of install is via homebrew or by cloning the repo this is a fairly safe assumption. Without having git installed on your system you will need to bypass part of the `setup.py` script to remove adding the commit hash to the version for installation.  
+
 One of the commands available requires the use of the `diff` binary to generate diffs of two versions of a package. Not having this binary installed will not prevent this software from being used, however it will cause an error in creating the diff file when the command is run. 
